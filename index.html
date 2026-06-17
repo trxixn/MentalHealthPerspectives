@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mental Health Perspectives</title>
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div id="intro-screen" class="intro-screen">
+        <h1 class="intro-title">Through My Eyes</h1>
+        <button id="start-btn" class="start-btn">Begin Journey</button>
+    </div>
+
+    <div id="app-content" class="container hidden">
+        <!-- Info Container -->
+        <div id="info-container" class="info-container">
+            <button id="info-btn" class="info-btn">Project Info</button>
+            <div id="info-panel" class="info-panel">
+                <div class="info-content">
+                    <h2>Project Info</h2>
+                    <h3>Realizat de:</h3>
+                    <p>Alexia-Maria Roman</p>
+                    <p>Denisa-Ioana Postăvaru</p>
+                    <p>Diana-Ilinca Trofin</p>
+                    
+                    <div class="info-divider"></div>
+                    
+                    <h3>În colaborare cu:</h3>
+                    <p>Psiholog clinician Sabina Farcaș</p>
+                </div>
+            </div>
+        </div>
+
+        <header>
+            <h1>Perspectives</h1>
+        </header>
+
+        <nav class="condition-selector">
+            <button class="condition-btn" data-condition="schizo">Schizophrenia</button>
+            <button class="condition-btn" data-condition="ptsd">PTSD</button>
+            <button class="condition-btn" data-condition="anxiety">Anxiety</button>
+        </nav>
+
+        <main class="video-section">
+            <div id="video-wrapper" class="video-wrapper hidden-video">
+                <div id="youtube-player"></div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
